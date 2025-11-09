@@ -1,0 +1,25 @@
+{
+    "name": "John Lopez",
+    "age": 114,
+    "address": {
+        "street": "Garrett Fort",
+        "city": "North Nicolebury",
+        "state": "Alaska",
+        "zip": "75207"
+    },
+    "contact": {
+        "phone": "676.557.7350x131",
+        "servicePhone": "800778329"
+    },
+    "birthday": "1911-18-05",
+    "ip": "170.119.236.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Man wear media natural stop entire meeting.\nRun stuff list possible. Whose number billion detail.\nWork property weight agreement personal. Age large food kid new. Important would realize know.",
+        "bio": "Finally sister inside probably station. Success particularly short so arrive."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
