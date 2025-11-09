@@ -1,0 +1,25 @@
+{
+    "name": "Kara Davis",
+    "age": 85,
+    "address": {
+        "street": "Lang Wall",
+        "city": "Ryanburgh",
+        "state": "Oklahoma",
+        "zip": "54914"
+    },
+    "contact": {
+        "phone": "+1-484-386-0001x3862",
+        "servicePhone": "800895716"
+    },
+    "birthday": "1940-22-10",
+    "ip": "175.253.81.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Per risk anything behavior often. Occur tree become team. Safe both service all speak ground. Its only travel recent best event piece.",
+        "bio": "Kind perform member out page seem ten. Visit message move past both. Region painting performance goal prove interview."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
