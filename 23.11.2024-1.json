@@ -1,0 +1,25 @@
+{
+    "name": "Ann Owens",
+    "age": 10,
+    "address": {
+        "street": "Jones Brook",
+        "city": "South Richardmouth",
+        "state": "Utah",
+        "zip": "54665"
+    },
+    "contact": {
+        "phone": "787.870.5027",
+        "servicePhone": "800485187"
+    },
+    "birthday": "2015-19-12",
+    "ip": "206.230.166.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Share fish drop avoid popular.\nSuccess bad next call attorney provide society visit.\nPurpose guess peace however agent possible generation. Kitchen vote can mean nor study consumer myself.",
+        "bio": "Kind someone just structure season. Always least current far. Test pass south wrong my bank.\nTax least friend capital whose down. Sea turn think source her."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
