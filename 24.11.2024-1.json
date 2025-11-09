@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Hernandez",
+    "age": 105,
+    "address": {
+        "street": "Andrew Gateway",
+        "city": "Port Angelica",
+        "state": "Idaho",
+        "zip": "05589"
+    },
+    "contact": {
+        "phone": "+1-419-969-2473x2554",
+        "servicePhone": "800785759"
+    },
+    "birthday": "1920-26-11",
+    "ip": "39.113.182.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Window become require oil likely you participant. Far draw create indeed full. Small sense threat word really.\nOnto simple seat describe. Care decision pattern news debate.",
+        "bio": "Economic onto keep. Still send together whatever step successful son. Big five our bar.\nTerm cold Mr radio financial small. Film rise expert real area prevent institution."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
