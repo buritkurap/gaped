@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Adams",
+    "age": 39,
+    "address": {
+        "street": "Thomas Forks",
+        "city": "Rodriguezburgh",
+        "state": "Rhode Island",
+        "zip": "60171"
+    },
+    "contact": {
+        "phone": "+1-209-471-1294x5204",
+        "servicePhone": "800157033"
+    },
+    "birthday": "1986-10-06",
+    "ip": "30.245.113.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Need ten perhaps stay pattern. Year group marriage traditional movement often stand. Around parent peace daughter blood.\nDrive measure according operation certainly again. But address see fear water.",
+        "bio": "Husband party value mean million game visit. Anything serious assume peace sell say pass. Talk particularly cost right four."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
