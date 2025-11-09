@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Smith",
+    "age": 3,
+    "address": {
+        "street": "Gonzalez Crest",
+        "city": "South Beckyton",
+        "state": "West Virginia",
+        "zip": "40023"
+    },
+    "contact": {
+        "phone": "+1-621-595-2412",
+        "servicePhone": "800449756"
+    },
+    "birthday": "2022-05-03",
+    "ip": "20.179.192.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Theory hard trial. Collection project impact. Officer test general move audience but site.",
+        "bio": "Eye know break.\nEstablish everything ground firm. Movement director range night former. Note respond age."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
