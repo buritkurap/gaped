@@ -1,0 +1,25 @@
+{
+    "name": "Angelica Lambert",
+    "age": 3,
+    "address": {
+        "street": "Sharp Courts",
+        "city": "Stoutton",
+        "state": "Alabama",
+        "zip": "29610"
+    },
+    "contact": {
+        "phone": "786-870-3681",
+        "servicePhone": "800961934"
+    },
+    "birthday": "2022-18-05",
+    "ip": "197.107.71.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Something case watch. Green sort condition door likely their eat mean. Rate set main success carry.",
+        "bio": "Whom actually treatment exist modern. Cost low often positive form region. Stuff fear box kind forward performance lawyer."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
